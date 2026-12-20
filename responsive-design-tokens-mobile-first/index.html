@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive dashboard demonstration using mobile-first CSS design tokens.">
+  <title>FlowBoard | Responsive Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#" aria-label="FlowBoard home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>FlowBoard</span>
+      </a>
+      <nav class="nav-list" aria-label="Dashboard">
+        <a class="nav-link active" href="#overview"><span aria-hidden="true">▦</span> Overview</a>
+        <a class="nav-link" href="#projects"><span aria-hidden="true">▣</span> Projects</a>
+        <a class="nav-link" href="#activity"><span aria-hidden="true">◷</span> Activity</a>
+        <a class="nav-link" href="#team"><span aria-hidden="true">♙</span> Team</a>
+      </nav>
+      <div class="sidebar-note">
+        <p class="note-title">Your workspace</p>
+        <p>Keep your tasks organised and stay on track.</p>
+      </div>
+    </aside>
+
+    <div class="main-area">
+      <header class="topbar">
+        <button class="icon-button menu-toggle" id="menu-toggle" type="button"
+                aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
+        <div class="breadcrumb">Workspace <span aria-hidden="true">/</span> Overview</div>
+        <div class="top-actions">
+          <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to dark theme">◐</button>
+          <div class="profile" aria-label="Signed in as Janani">
+            <span class="avatar" aria-hidden="true">J</span>
+            <span class="profile-name">Janani</span>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content" class="content">
+        <section class="welcome" id="overview" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">MONDAY, YOUR WORKSPACE</p>
+            <h1 id="page-title">Good morning, Janani <span aria-hidden="true">✦</span></h1>
+            <p class="muted">Here is a quick look at your project progress.</p>
+          </div>
+          <button class="primary-button" type="button">＋ New project</button>
+        </section>
+
+        <section class="stats-grid" aria-label="Workspace summary">
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Total projects</span><span class="stat-icon purple">▣</span></div>
+            <p class="stat-value">12</p><p class="stat-foot"><span class="positive">↑ 8%</span> from last month</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Tasks completed</span><span class="stat-icon green">✓</span></div>
+            <p class="stat-value">48</p><p class="stat-foot"><span class="positive">↑ 12%</span> from last month</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">In progress</span><span class="stat-icon orange">◷</span></div>
+            <p class="stat-value">07</p><p class="stat-foot">Across 4 projects</p>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Team members</span><span class="stat-icon blue">♙</span></div>
+            <p class="stat-value">06</p><p class="stat-foot">All members active</p>
+          </article>
+        </section>
+
+        <section class="panel-grid" id="projects">
+          <article class="panel project-panel">
+            <div class="section-heading"><div><p class="eyebrow">OVERVIEW</p><h2>Project progress</h2></div><a href="#activity" class="text-link">View activity →</a></div>
+            <div class="progress-item"><div class="progress-info"><span>Website redesign</span><strong>82%</strong></div><div class="progress-track"><span style="width:82%"></span></div></div>
+            <div class="progress-item"><div class="progress-info"><span>Mobile application</span><strong>64%</strong></div><div class="progress-track"><span style="width:64%"></span></div></div>
+            <div class="progress-item"><div class="progress-info"><span>Research and planning</span><strong>45%</strong></div><div class="progress-track"><span style="width:45%"></span></div></div>
+            <div class="progress-item"><div class="progress-info"><span>Content management</span><strong>28%</strong></div><div class="progress-track"><span style="width:28%"></span></div></div>
+          </article>
+
+          <article class="panel deadline-panel">
+            <div class="section-heading"><div><p class="eyebrow">UPCOMING</p><h2>Next deadlines</h2></div><span class="calendar-icon" aria-hidden="true">▦</span></div>
+            <div class="deadline"><span class="date-box"><strong>22</strong><small>DEC</small></span><div><strong>Design review</strong><p>Website redesign</p></div><span class="status status-soon">Soon</span></div>
+            <div class="deadline"><span class="date-box"><strong>24</strong><small>DEC</small></span><div><strong>Prototype update</strong><p>Mobile application</p></div><span class="status status-progress">In 4 days</span></div>
+            <div class="deadline"><span class="date-box"><strong>28</strong><small>DEC</small></span><div><strong>Project report</strong><p>Research and planning</p></div><span class="status status-later">Later</span></div>
+          </article>
+        </section>
+
+        <section class="panel activity-panel" id="activity" aria-labelledby="activity-title">
+          <div class="section-heading"><div><p class="eyebrow">WORKSPACE UPDATES</p><h2 id="activity-title">Recent activity</h2></div><a href="#team" class="text-link">See all →</a></div>
+          <div class="table-wrap">
+            <table>
+              <caption class="visually-hidden">Recent project activity</caption>
+              <thead><tr><th scope="col">Task</th><th scope="col">Project</th><th scope="col">Status</th><th scope="col">Updated</th></tr></thead>
+              <tbody>
+                <tr><td>Homepage layout</td><td>Website redesign</td><td><span class="table-status completed">Completed</span></td><td>Today</td></tr>
+                <tr><td>Login screen</td><td>Mobile application</td><td><span class="table-status review">In review</span></td><td>Yesterday</td></tr>
+                <tr><td>User research</td><td>Research and planning</td><td><span class="table-status progress">In progress</span></td><td>Dec 17</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <footer class="footer" id="team">© 2026 FlowBoard · Responsive dashboard demo</footer>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
